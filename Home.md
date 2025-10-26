@@ -1,4 +1,4 @@
-# Project Name
+# Principal Component Analysis (PCA): Mathematical Derivation and Application
 
 Welcome to the **Wiki for my Honors Project**!  
 This wiki documents the goals, notes, datasets, methods, and results of the project.
@@ -20,7 +20,7 @@ This wiki documents the goals, notes, datasets, methods, and results of the proj
 ---
 
 ## 🧩 Overview
-Describe the research question or problem being addressed.
+This project explores Principal Component Analysis (PCA) from both a mathematical and practical perspective. It covers the math behind covariance matrices, eigenvalue decomposition, and the optimization problem that defines PCA. It also includes a hands-on implementation using Python.
 
 Example:
 > This project analyzes global temperature data to model long-term climate trends using machine learning techniques.
