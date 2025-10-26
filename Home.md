@@ -20,15 +20,24 @@ This wiki documents the goals, notes, datasets, methods, and results of the proj
 ---
 
 ## 🧩 Overview
-This project explores Principal Component Analysis (PCA) from both a mathematical and practical perspective. It covers the math behind covariance matrices, eigenvalue decomposition, and the optimization problem that defines PCA. It also includes a hands-on implementation using Python.
+This project explores Principal Component Analysis (PCA) from both mathematical and practical perspectives.
+It covers:
+
+* Covariance matrices and variance maximization
+
+* The constrained optimization problem that leads to the eigenvalue equation
+
+* Eigenvalue decomposition and component interpretation
+
+* Implementation of PCA from scratch in Python
 
 Example:
 > This project analyzes global temperature data to model long-term climate trends using machine learning techniques.
 
 Include:
-- Project goals  
-- Motivation  
-- Expected deliverables (e.g., trained model, dashboard, paper)
+- Project goals: Understand PCA mathematically and apply it on real data.
+- Expected deliverables: 
+* Covariance matrices and variance maximization
 
 ---
 
