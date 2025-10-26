@@ -27,17 +27,12 @@ It covers:
 
 * The constrained optimization problem that leads to the eigenvalue equation
 
-* Eigenvalue decomposition and component interpretation
-
 * Implementation of PCA from scratch in Python
 
-Example:
-> This project analyzes global temperature data to model long-term climate trends using machine learning techniques.
 
 Include:
 - Project goals: Understand PCA mathematically and apply it on real data.
-- Expected deliverables: 
-* Covariance matrices and variance maximization
+- Expected deliverables: PCA implementation, and final report.
 
 ---
 
