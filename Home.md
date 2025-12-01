@@ -1,88 +1,57 @@
-# Principal Component Analysis (PCA): Mathematical Derivation and Application
+# **PCA Analysis on Auto MPG Dataset**
 
-Welcome to the **Wiki for my Honors Project**!  
-This wiki documents the goals, notes, datasets, methods, and results of the project.
-
----
-
-## 📚 Contents
-
-- [Overview](#overview)
-- [Detailed Notes](#detailed-notes)
-- [Data Sources](#data-sources)
-- [Exploratory Analysis](#exploratory-analysis)
-- [Modeling](#modeling)
-- [Evaluation](#evaluation)
-- [Results & Discussion](#results--discussion)
-- [Reproducibility](#reproducibility)
-- [Contributing](#contributing)
+Welcome to the project wiki! This project performs **Principal Component Analysis (PCA)** on the **Auto MPG dataset** to explore dimensionality reduction, interpret feature relationships, and compare a manual PCA implementation with scikit-learn’s built-in PCA.
 
 ---
 
-## 🧩 Overview
-This project explores Principal Component Analysis (PCA) from both mathematical and practical perspectives.
-It covers:
+## **Project Overview**
 
-* Covariance matrices and variance maximization
+The dataset contains various characteristics of cars manufactured between 1970–1982, such as horsepower, weight, displacement, acceleration, year, and more.
 
-* The constrained optimization problem that leads to the eigenvalue equation
+This project:
 
-* Implementation of PCA from scratch in Python
-
-
-Include:
-- Project goals: Understand PCA mathematically and apply it on real data.
-- Expected deliverables: PCA implementation, and final report.
+* Cleans and preprocesses the dataset
+* Implements **PCA from scratch** (using covariance matrix + eigen decomposition)
+* Uses **scikit-learn’s PCA** for comparison
+* Evaluates and visualizes the results
+* Compares differences in outputs between both PCA methods
 
 ---
 
-## Detailed Notes
----
+## 📁 **Quick Links**
 
-## 🧠 Data Sources
-- [Data Overview](Data-Overview)
-- [Data Cleaning & Preprocessing](Data-Cleaning-and-Preprocessing)
-- [Feature Engineering](Feature-Engineering)
+Use these pages to navigate through the key topics:
 
----
-
-## 📊 Exploratory Analysis
-- [Descriptive Statistics](Descriptive-Statistics)
-- [Visualizations](Visualizations)
-- [Key Insights](Key-Insights)
+* **[[Dataset Details](https://chatgpt.com/g/g-p-68d160e8db308191b62f566ff0ccd548-2600-honors-project/c/dataset-details)](dataset-details)**
+* **[[Cleaning & Preprocessing](https://chatgpt.com/g/g-p-68d160e8db308191b62f566ff0ccd548-2600-honors-project/c/cleaning-and-preprocessing)](cleaning-and-preprocessing)**
+* **[[PCA From Scratch](https://chatgpt.com/g/g-p-68d160e8db308191b62f566ff0ccd548-2600-honors-project/c/pca-from-scratch)](pca-from-scratch)**
+* **[[Scikit-Learn PCA](https://chatgpt.com/g/g-p-68d160e8db308191b62f566ff0ccd548-2600-honors-project/c/sklearn-pca)](sklearn-pca)**
+* **[[Results & Comparison](https://chatgpt.com/g/g-p-68d160e8db308191b62f566ff0ccd548-2600-honors-project/c/results-comparison)](results-comparison)**
+* **[[Visualizations](https://chatgpt.com/g/g-p-68d160e8db308191b62f566ff0ccd548-2600-honors-project/c/visualizations)](visualizations)**
 
 ---
 
-## 🧮 Modeling
-- [Model Selection](Model-Selection)
-- [Training Pipeline](Training-Pipeline)
-- [Hyperparameter Tuning](Hyperparameter-Tuning)
-- [Baseline vs. Final Model](Baseline-vs-Final-Model)
+## **Dataset Summary**
 
----
+* **Original Columns:**
+  `mpg`, `cylinders`, `displacement`, `horsepower`, `weight`, `acceleration`, `year`, `origin`, `name`
+* **Problematic Values:**
+  Rows with `horsepower = '?'` removed.
+* **Column Dropped:**
+  `name` (categorical with many unique values)
+* **Final Shape After Cleaning:**
+  **392 rows × 8 numerical features**
 
-## 📈 Evaluation
-- [Metrics](Metrics)
-- [Validation Strategy](Validation-Strategy)
-- [Error Analysis](Error-Analysis)
+Before applying PCA, the features are standardized using **StandardScaler** so each variable contributes equally.
 
----
 
-## 🧾 Results & Discussion
-- [Findings](Findings)
-- [Interpretation](Interpretation)
-- [Limitations](Limitations)
-- [Future Work](Future-Work)
+## 🧮 **Purpose of the Project**
 
----
+The main goal of this project is to **understand PCA at a deeper level** by connecting it directly to linear algebra:
 
-## 🔁 Reproducibility
-- [Environment Setup](Environment-Setup)
-- [Data Access](Data-Access)
-- [Notebook Execution](Notebook-Execution)
-- [Versioning](Versioning)
+* How the covariance matrix is formed
+* How eigenvalues and eigenvectors determine directions of maximum variance
+* Why principal components are orthogonal
+* What PCA is actually doing “behind the scenes” before sklearn simplifies everything
 
----
-
-## 🤝 Contribu
-
+By implementing PCA manually first, this project builds strong intuition about how PCA works mathematically.
