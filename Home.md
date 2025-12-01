@@ -28,8 +28,7 @@ Use these pages to navigate through the key topics:
 - [[Cleaning & Preprocessing|Cleaning & Preprocessing]]
 - [[PCA From Scratch|PCA From Scratch]]
 - [[Scikit-Learn PCA|Scikit-Learn PCA]]
-- [[Results & Comparison|Results & Comparison]]
-- [[Visualizations|Visualizations]]
+- [[Results|Results]]
 
 
 ---
