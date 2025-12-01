@@ -31,20 +31,6 @@ Use these pages to navigate through the key topics:
 
 ---
 
-## **Dataset Summary**
-
-* **Original Columns:**
-  `mpg`, `cylinders`, `displacement`, `horsepower`, `weight`, `acceleration`, `year`, `origin`, `name`
-* **Problematic Values:**
-  Rows with `horsepower = '?'` removed.
-* **Column Dropped:**
-  `name` (categorical with many unique values)
-* **Final Shape After Cleaning:**
-  **392 rows × 8 numerical features**
-
-Before applying PCA, the features are standardized using **StandardScaler** so each variable contributes equally.
-
-
 ## **Purpose of the Project**
 
 The main goal of this project is to **understand PCA at a deeper level** by connecting it directly to linear algebra:
