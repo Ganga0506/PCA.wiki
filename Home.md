@@ -27,7 +27,7 @@ Use these pages to navigate through the key topics:
 * **[[PCA From Scratch](https://chatgpt.com/g/g-p-68d160e8db308191b62f566ff0ccd548-2600-honors-project/c/pca-from-scratch)]**
 * **[[Scikit-Learn PCA](https://chatgpt.com/g/g-p-68d160e8db308191b62f566ff0ccd548-2600-honors-project/c/sklearn-pca)]]**
 * **[[Results & Comparison](https://chatgpt.com/g/g-p-68d160e8db308191b62f566ff0ccd548-2600-honors-project/c/results-comparison)]**
-* **[[Visualizations](https://chatgpt.com/g/g-p-68d160e8db308191b62f566ff0ccd548-2600-honors-project/c/visualizations)](visualizations)**
+* **[[Visualizations](https://chatgpt.com/g/g-p-68d160e8db308191b62f566ff0ccd548-2600-honors-project/c/visualizations)]**
 
 ---
 
