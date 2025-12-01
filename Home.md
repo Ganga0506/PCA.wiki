@@ -18,15 +18,15 @@ This project:
 
 ---
 
-## 📁 **Quick Links**
+## **Quick Links**
 
 Use these pages to navigate through the key topics:
 
-* **[[Dataset Details](https://chatgpt.com/g/g-p-68d160e8db308191b62f566ff0ccd548-2600-honors-project/c/dataset-details)](dataset-details)**
-* **[[Cleaning & Preprocessing](https://chatgpt.com/g/g-p-68d160e8db308191b62f566ff0ccd548-2600-honors-project/c/cleaning-and-preprocessing)](cleaning-and-preprocessing)**
-* **[[PCA From Scratch](https://chatgpt.com/g/g-p-68d160e8db308191b62f566ff0ccd548-2600-honors-project/c/pca-from-scratch)](pca-from-scratch)**
-* **[[Scikit-Learn PCA](https://chatgpt.com/g/g-p-68d160e8db308191b62f566ff0ccd548-2600-honors-project/c/sklearn-pca)](sklearn-pca)**
-* **[[Results & Comparison](https://chatgpt.com/g/g-p-68d160e8db308191b62f566ff0ccd548-2600-honors-project/c/results-comparison)](results-comparison)**
+* **[[Dataset Details](https://chatgpt.com/g/g-p-68d160e8db308191b62f566ff0ccd548-2600-honors-project/c/dataset-details)]**
+* **[[Cleaning & Preprocessing](https://chatgpt.com/g/g-p-68d160e8db308191b62f566ff0ccd548-2600-honors-project/c/cleaning-and-preprocessing)]**
+* **[[PCA From Scratch](https://chatgpt.com/g/g-p-68d160e8db308191b62f566ff0ccd548-2600-honors-project/c/pca-from-scratch)]**
+* **[[Scikit-Learn PCA](https://chatgpt.com/g/g-p-68d160e8db308191b62f566ff0ccd548-2600-honors-project/c/sklearn-pca)]]**
+* **[[Results & Comparison](https://chatgpt.com/g/g-p-68d160e8db308191b62f566ff0ccd548-2600-honors-project/c/results-comparison)]**
 * **[[Visualizations](https://chatgpt.com/g/g-p-68d160e8db308191b62f566ff0ccd548-2600-honors-project/c/visualizations)](visualizations)**
 
 ---
@@ -45,7 +45,7 @@ Use these pages to navigate through the key topics:
 Before applying PCA, the features are standardized using **StandardScaler** so each variable contributes equally.
 
 
-## 🧮 **Purpose of the Project**
+## **Purpose of the Project**
 
 The main goal of this project is to **understand PCA at a deeper level** by connecting it directly to linear algebra:
 
