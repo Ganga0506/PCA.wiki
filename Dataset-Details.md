@@ -1,5 +1,3 @@
-# Dataset Details
-
 This project uses the **Auto MPG dataset** (1970–1982) with 392 cleaned rows and 8 numeric features.
 
 ---
