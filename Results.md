@@ -63,7 +63,7 @@ plt.show()
 
 ---
 
-## **Step 3: Important Stuff*
+## **Step 3: Important Stuff**
 
 * Manual and scikit-learn PCA **produce identical results** for eigenvalues, eigenvectors, and explained variance ratios.
 * Confirms that scratch PCA implementation is mathematically correct.
