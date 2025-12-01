@@ -22,12 +22,15 @@ This project:
 
 Use these pages to navigate through the key topics:
 
-* **[[Dataset Details](https://chatgpt.com/g/g-p-68d160e8db308191b62f566ff0ccd548-2600-honors-project/c/dataset-details)]**
-* **[[Cleaning & Preprocessing](https://chatgpt.com/g/g-p-68d160e8db308191b62f566ff0ccd548-2600-honors-project/c/cleaning-and-preprocessing)]**
-* **[[PCA From Scratch](https://chatgpt.com/g/g-p-68d160e8db308191b62f566ff0ccd548-2600-honors-project/c/pca-from-scratch)]**
-* **[[Scikit-Learn PCA](https://chatgpt.com/g/g-p-68d160e8db308191b62f566ff0ccd548-2600-honors-project/c/sklearn-pca)]]**
-* **[[Results & Comparison](https://chatgpt.com/g/g-p-68d160e8db308191b62f566ff0ccd548-2600-honors-project/c/results-comparison)]**
-* **[[Visualizations](https://chatgpt.com/g/g-p-68d160e8db308191b62f566ff0ccd548-2600-honors-project/c/visualizations)]**
+## 📁 Quick Links
+
+- [[Dataset Details|Dataset Details]]
+- [[Cleaning & Preprocessing|Cleaning & Preprocessing]]
+- [[PCA From Scratch|PCA From Scratch]]
+- [[Scikit-Learn PCA|Scikit-Learn PCA]]
+- [[Results & Comparison|Results & Comparison]]
+- [[Visualizations|Visualizations]]
+
 
 ---
 
