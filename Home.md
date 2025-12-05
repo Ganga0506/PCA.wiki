@@ -29,6 +29,7 @@ Use these pages to navigate through the key topics:
 - [[PCA From Scratch|PCA From Scratch]]
 - [[Scikit-Learn PCA|Scikit-Learn PCA]]
 - [[Results|Results]]
+- [[Interpreting PCA|Interpreting PCA]]
 
 
 ---
