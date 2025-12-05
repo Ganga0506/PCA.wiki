@@ -69,7 +69,7 @@ PC5–PC8: each < 3%
 
 # Step 4: Principal Component Interpretations
 
-Based on eigenvectors and loadings:
+Based on eigenvectors:
 
 ## PC1 — “Car Size / Power vs Fuel Efficiency” (67%)
 
