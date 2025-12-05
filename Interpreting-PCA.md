@@ -1,5 +1,3 @@
-# Interpreting PCA 
-
 This page explains *why* the results make sense for the **Auto MPG dataset**, and interprets what each principal component (PC) represents.
 
 ---
